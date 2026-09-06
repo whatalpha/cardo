@@ -1,14 +1,22 @@
 {
   "manifest_version": 3,
   "name": "Cardo",
-  "version": "1.3.0",
-  "description": "A clean, local-first bookmark dashboard for your new tab.",
+  "version": "1.4.0",
+  "description": "A clean, local-first bookmark dashboard for new tab.",
+  "author": "whatalpha",
+  "homepage_url": "https://github.com/whatalpha/cardo",
   "chrome_url_overrides": {
     "newtab": "newtab.html"
   },
   "permissions": [
     "storage"
   ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "cardo@newtab.extension",
+      "strict_min_version": "109.0"
+    }
+  },
   "icons": {
     "16": "icons/icon16.png",
     "48": "icons/icon48.png",
