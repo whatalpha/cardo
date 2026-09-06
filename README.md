@@ -14,6 +14,10 @@ A new tab Chrome extension built with Claude. Mainly for personal use.
 
 ## How to Install
 
+### Firefox
+* Submitted to **Firefox Add-ons (AMO)** for review.
+
+### Chrome (Developer Mode)
 1. Download or clone this repo.
 2. Go to `chrome://extensions/` in Chrome.
 3. Turn on **Developer mode** (top right).
